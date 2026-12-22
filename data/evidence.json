@@ -1,0 +1,40 @@
+[
+  {
+    "pmid": "36147777",
+    "panels": [
+      "senescence"
+    ],
+    "title": "Characterization of cellular senescence in aging skeletal muscle",
+    "context": "Mouse single-cell and fiber analyses with human comparisons. Older muscle showed heterogeneous p16- and p21-related signals. Intervention evidence in this report was in mice.",
+    "limitation": "CDKN2A probe sets may cover multiple isoforms. Bulk RNA alone cannot count senescent cells."
+  },
+  {
+    "pmid": "36516485",
+    "panels": [
+      "senescence"
+    ],
+    "title": "Single nuclei profiling identifies cell specific markers of skeletal muscle aging, frailty, and senescence",
+    "context": "Human muscle profiling reported higher CDKN1A in bulk comparisons involving age and frailty. Cell-specific results inform the interpretation of mixed tissue.",
+    "limitation": "Frailty and chronological age capture different contrasts."
+  },
+  {
+    "pmid": "38379415",
+    "panels": [
+      "inflammation",
+      "respiratory_chain"
+    ],
+    "title": "Age-related changes in human skeletal muscle transcriptome and proteome are more affected by chronic inflammation and physical inactivity than primary aging",
+    "context": "A comparison including people with osteoarthritis linked immune and mitochondrial expression differences to chronic inflammation and disuse.",
+    "limitation": "Osteoarthritis and activity differences limit transfer to generally healthy donors."
+  },
+  {
+    "pmid": "16789832",
+    "panels": [
+      "respiratory_chain",
+      "inflammation"
+    ],
+    "title": "Transcriptional profiling of aging in human muscle reveals a common aging signature",
+    "context": "Human muscle microarrays and comparisons across tissues identified lower electron transport gene expression and higher complement-related signals with age.",
+    "limitation": "A broad expression signature does not establish a particular gene effect or an enzymatic activity change."
+  }
+]

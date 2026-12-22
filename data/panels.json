@@ -1,0 +1,40 @@
+{
+  "senescence": [
+    "CDKN1A",
+    "CDKN2A",
+    "CDKN2B",
+    "GLB1",
+    "GADD45A",
+    "SERPINE1",
+    "IGFBP7",
+    "IGFBP3",
+    "GDF15",
+    "TP53"
+  ],
+  "inflammation": [
+    "IL6",
+    "IL1B",
+    "TNF",
+    "CCL2",
+    "CXCL10",
+    "NFKBIA",
+    "STAT3",
+    "C1QA",
+    "C1QB",
+    "C3"
+  ],
+  "respiratory_chain": [
+    "NDUFS1",
+    "NDUFV1",
+    "NDUFA9",
+    "SDHA",
+    "SDHB",
+    "UQCRC1",
+    "UQCRC2",
+    "CYC1",
+    "COX4I1",
+    "COX5A",
+    "COX6C",
+    "COX7A1"
+  ]
+}
