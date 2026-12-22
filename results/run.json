@@ -1,0 +1,35 @@
+{
+  "accession": "GSE25941",
+  "platform": "GPL570",
+  "inputs": {
+    "matrix": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE25nnn/GSE25941/matrix/GSE25941_series_matrix.txt.gz",
+    "annotation": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz"
+  },
+  "sha256": {
+    "matrix": "b91d9c467cb86e391e03db158347e2d8a527aea02cb1e7311fff9f4af1d177ec",
+    "annotation": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+  },
+  "panel_sha256": "665a70beb0515166c44a39db981241680fb56ba758cbd7c379e0ffef8459bfa3",
+  "cohort_sha256": "a57034fcd049e648938dfdc78cc913327b0462d762c6b38c1557f69160e4e45c",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "statsmodels": "0.14.5",
+    "matplotlib": "3.10.7"
+  },
+  "n_samples": 36,
+  "probes": 54675,
+  "mapped_probes": 42891,
+  "tested_genes": 20843,
+  "q_lt_0_05": 877,
+  "variance": [
+    0.07893109555791653,
+    0.06015463518550675
+  ],
+  "seed": 25941,
+  "permutations": 9999,
+  "contrast": "Older minus young, adjusted for sex",
+  "scale": "log2(MAS5 signal + 1)"
+}

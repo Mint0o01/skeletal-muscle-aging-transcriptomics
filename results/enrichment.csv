@@ -1,0 +1,7 @@
+panel,direction,overlap,members,hits,universe,genes,p,q
+senescence,higher,1,9,532,20843,CDKN1A,0.20764455663431539,0.4557549955639694
+inflammation,higher,1,10,532,20843,C1QB,0.2278774977819847,0.4557549955639694
+respiratory_chain,higher,0,12,532,20843,,1.0,1.0
+senescence,lower,0,9,345,20843,,1.0,1.0
+inflammation,lower,0,10,345,20843,,1.0,1.0
+respiratory_chain,lower,3,12,345,20843,"COX5A,CYC1,UQCRC1",0.0008851670960855881,0.005311002576513528
