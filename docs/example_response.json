@@ -1,0 +1,42 @@
+{
+  "dataset": "GSE25941",
+  "contrast": "Older minus young, adjusted for sex",
+  "scale": "log2(MAS5 signal + 1)",
+  "n_samples": 36,
+  "fdr": 0.05,
+  "results": [
+    {
+      "gene": "CDKN1A",
+      "effect": 1.7675251588037804,
+      "ci95": [
+        0.9211881260071907,
+        2.61386219160037
+      ],
+      "p": 0.00016510283054691535,
+      "q": 0.011789780125541395,
+      "hc3_q": 0.04289093417186066,
+      "passes_fdr": true,
+      "panels": [
+        "senescence"
+      ]
+    },
+    {
+      "gene": "UQCRC1",
+      "effect": -0.3402485148917228,
+      "ci95": [
+        -0.49475146220403565,
+        -0.18574556757940996
+      ],
+      "p": 8.450477742351658e-05,
+      "q": 0.007559369424198953,
+      "hc3_q": 0.027940970158503765,
+      "passes_fdr": true,
+      "panels": [
+        "respiratory_chain"
+      ]
+    }
+  ],
+  "missing": [
+    "GLB1"
+  ]
+}
