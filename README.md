@@ -1,5 +1,6 @@
-# Computational Biology of Aging
-### Age-associated gene expression in human skeletal muscle
+# Age-Associated Gene Expression in Human Skeletal Muscle
+
+*A sex-adjusted transcriptomic analysis of 36 vastus lateralis biopsies from GSE25941*
 
 **Independent research project · Fall 2026 · Yumin Min**
 
@@ -44,8 +45,8 @@ Of **20,843 genes**, 877 met BH q < 0.05 in the primary model. Expression was hi
 Use Python 3.12 on a machine with internet access for the initial package and GEO downloads. The analysis uses public data and needs no credentials.
 
 ```bash
-git clone https://github.com/Mint0o01/computational-biology-of-aging.git
-cd computational-biology-of-aging
+git clone https://github.com/Mint0o01/skeletal-muscle-aging-transcriptomics.git
+cd skeletal-muscle-aging-transcriptomics
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
